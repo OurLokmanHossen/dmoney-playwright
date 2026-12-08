@@ -415,6 +415,19 @@ test('Verify Agent Self Statement', async ({ page }) => {
 
     await expect(page).toHaveURL(/self-statement/);
 
+    // Set transaction date range
+    const today = new Date().toLocaleDateString('en-CA', {
+        timeZone: 'Asia/Dhaka'
+    });
+
+    const yesterday = new Date(Date.now() - 86400000)
+        .toLocaleDateString('en-CA', {
+            timeZone: 'Asia/Dhaka'
+        });
+
+    await page.getByLabel('From Date').fill(yesterday);
+    await page.getByLabel('To Date').fill(today);
+
     // Verify transaction history
     await expect(
         page.getByText('Transaction History (Total: 2)')
