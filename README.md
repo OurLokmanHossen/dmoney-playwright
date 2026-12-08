@@ -28,6 +28,10 @@ An automated UI testing project for the dMoney Portal using Playwright and TypeS
 
 [View Test Cases — Google Sheets](https://docs.google.com/spreadsheets/d/1AJc7W_WuqpamZpFKAeao4dnYNasYh5N5QdaeKmp0MF4/edit?usp=sharing)
 
+## Test Execution Video
+
+[Watch Full Automation Execution — Google Drive](https://drive.google.com/file/d/1l_VIC8RondpUKJ_YFEYQziZXJzijg5jR/view?usp=sharing)
+
 ## Installation & Configuration
 
 Install the required dependencies:
